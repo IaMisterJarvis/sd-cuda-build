@@ -1,0 +1,35 @@
+# secrets
+.env
+.env.*
+*.token
+*.key
+*.pem
+*.pfx
+*credentials*.json
+*secret*.json
+*service-account*.json
+secrets/
+session_*.json
+*.bak.*token*
+*.bak.*key*
+*.bak.*secret*
+*.bak.*env*
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# node
+node_modules/
+# build
+.gradle/
+build/
+.idea/workspace.xml
+# editor
+.vscode/
+.idea/
+*.swp
+# OS
+Thumbs.db
+.DS_Store
